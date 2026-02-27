@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cst-001",
+    "name": "Northbridge Retail Group",
+    "segment": "Enterprise",
+    "telemetryCoverage": 62,
+    "alertSignalQuality": 58,
+    "cloudIntegrationDepth": 65,
+    "cicdMonitoringCoverage": 45,
+    "qbrReadiness": 52
+  },
+  {
+    "id": "cst-002",
+    "name": "HelioPay Platforms",
+    "segment": "Mid-Market",
+    "telemetryCoverage": 78,
+    "alertSignalQuality": 74,
+    "cloudIntegrationDepth": 72,
+    "cicdMonitoringCoverage": 66,
+    "qbrReadiness": 68
+  },
+  {
+    "id": "cst-003",
+    "name": "Aster MedOps",
+    "segment": "Enterprise",
+    "telemetryCoverage": 88,
+    "alertSignalQuality": 82,
+    "cloudIntegrationDepth": 80,
+    "cicdMonitoringCoverage": 77,
+    "qbrReadiness": 84
+  }
+]
